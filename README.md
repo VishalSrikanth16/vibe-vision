@@ -98,11 +98,11 @@ Server runs on http://localhost:5000
 Client runs on http://localhost:3000
 
 ## Getting Started
-1.Sign Up: Create a new account with email and password
-2.Camera Access: Allow camera permissions for emotion detection
-3.AI Scanning: Show your face to the camera for mood analysis
-4.Music Discovery: Receive personalized song recommendations
-5.Play & Enjoy: Click any song to play 30-second previews (Demo)
+1. Sign Up: Create a new account with email and password
+2. Camera Access: Allow camera permissions for emotion detection
+3. AI Scanning: Show your face to the camera for mood analysis
+4. Music Discovery: Receive personalized song recommendations
+5. Play & Enjoy: Click any song to play 30-second previews (Demo)
 
 ## Search Modes
 1. 🤖 AI Scan: Perfect for discovering new music based on your current mood
@@ -144,13 +144,13 @@ vibevision/
 
 ## 🎨 Emotion Mapping
 ### Emotion	Music Genre	Description
-Happy	- Pop, Dance	Uplifting and energetic tracks
-Sad	- Acoustic, Ballads	Emotional and reflective music
-Angry	- Rock, Metal	Powerful and intense songs
-Neutral	- Lo-fi, Chill	Relaxed and balanced music
-Surprised	- Electronic, Party	Dynamic and unexpected tracks
-Fearful	- Ambient, Cinematic	Atmospheric and tense music
-Disgusted	- Alternative, Experimental	Edgy and unconventional sounds
+Happy	- ```Pop, Dance	Uplifting and energetic tracks```
+Sad	- ```Acoustic, Ballads	Emotional and reflective music```
+Angry	- ```Rock, Metal	Powerful and intense songs```
+Neutral	- ```Lo-fi, Chill	Relaxed and balanced music```
+Surprised	- ```Electronic, Party	Dynamic and unexpected tracks```
+Fearful	- ```Ambient, Cinematic	Atmospheric and tense music```
+Disgusted	- ```Alternative, Experimental	Edgy and unconventional sounds```
 
 
 ## 🙏 Acknowledgments
