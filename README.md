@@ -2,8 +2,6 @@
 
 <div align="center">
 
-![VibeVision Banner](https://via.placeholder.com/1200x400/7C3AED/FFFFFF?text=VIBEVISION+-+AI+Music+Discovery)
-
 **AI Powered Music Discovery Through Real-Time Emotion Detection**
 
 [![React](https://img.shields.io/badge/React-18.2.0-61DAFB?logo=react)](https://reactjs.org/)
@@ -74,28 +72,28 @@
 ```git clone https://github.com/VishalSrikanth16/vibevision.git```
 ```cd vibevision```
 
-# Navigate to server directory
+## Navigate to server directory
 ```cd server```
 
-# Install dependencies
+## Install dependencies
 ```npm install```
 
-# Create .env file with:
+## Create .env file with:
 ```echo "MONGODB_URI=your_mongodb_connection_string```
 ```JWT_SECRET=your_jwt_secret_key```
 ```PORT=5000``` 
 
-# Start development server
+## Start development server
 ``` npm run dev```
 Server runs on http://localhost:5000
 
-# Open new terminal, navigate to client directory
+## Open new terminal, navigate to client directory
 ```cd client```
 
-# Install dependencies
+## Install dependencies
 ```npm install```
 
-# Start development server
+## Start development server
 ```npm start```
 Client runs on http://localhost:3000
 
@@ -155,14 +153,13 @@ Fearful	- Ambient, Cinematic	Atmospheric and tense music
 Disgusted	- Alternative, Experimental	Edgy and unconventional sounds
 
 
-
-# 🙏 Acknowledgments
+## 🙏 Acknowledgments
 TensorFlow.js team for amazing client-side ML capabilities
 Apple iTunes API for comprehensive music data
 React and Node.js communities for excellent documentation
 Tailwind CSS for the incredible utility-first framework
 All contributors and testers who helped improve VibeVision
 
-# 📄 License
+## 📄 License
 This project is licensed under the MIT License
   
